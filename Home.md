@@ -9,5 +9,6 @@ Welcome to the vrgame-htc-vive-jam wiki!
   * [[Monster]]
   * [[Weapon]]
   * [[Effect]]
+  * [[GUI]]
   * [[Music & Sound]]
   * [[Tools]]
