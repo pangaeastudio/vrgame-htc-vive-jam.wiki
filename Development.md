@@ -10,6 +10,7 @@
   * PhotoShop CS6
   * 3DMax 2010/2012
 * 协作软件：
-  * 飞秋等？
+  * 飞秋/飞鸽等？
+  * 共享目录
   * QQ
-  * SVN、Git？
+  * GitLib？
