@@ -13,4 +13,4 @@
   * 飞秋/飞鸽等？
   * 共享目录
   * QQ
-  * GitLib？
+  * GitLib：参考[《Windows+Git+TortoiseGit+COPSSH安装图文教程》](http://blog.csdn.net/aaron_luchen/article/details/10498181/)
