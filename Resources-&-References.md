@@ -9,3 +9,6 @@
 
 * Weapon
 链接: http://pan.baidu.com/s/1sj628zj 密码: 4wu8
+
+* Actor
+链接：http://pan.baidu.com/s/1kTF2wPD 密码：gxlv
