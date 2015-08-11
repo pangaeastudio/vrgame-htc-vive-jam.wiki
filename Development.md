@@ -6,3 +6,10 @@
 * VS 2012/2013
 * Plugins:
   * NodeCanvas/PlayMaker
+* 美术软件：
+  * PhotoShop
+  * 3DMax 2010、2012
+* 协作软件：
+  * 飞秋等？
+  * QQ
+  * SVN、Git？
