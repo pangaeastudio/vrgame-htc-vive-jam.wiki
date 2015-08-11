@@ -14,10 +14,12 @@
   2. 关卡模式：玩家按照规划的路线依次清除怪物，并最终战胜boss。
 * 资源：
   * Weapon System
+  * Environment Pack (Mobile)
+  * Landscape 1/2
   * TaD - Sewer Kit
-  * Top-Down Dungeons
+  * Top-Down Dungeons (Mobile)
   * Top-Down_Devil
-  * Underworld Cave Environment
+  * Underworld Cave Environment (Mobile)
 
 ### 游戏设计2
 
