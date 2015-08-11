@@ -7,8 +7,8 @@
 * Plugins:
   * NodeCanvas/PlayMaker
 * 美术软件：
-  * PhotoShop
-  * 3DMax 2010、2012
+  * PhotoShop CS6
+  * 3DMax 2010/2012
 * 协作软件：
   * 飞秋等？
   * QQ
