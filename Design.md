@@ -12,6 +12,12 @@
 * 两张地图（类似Dungeon Breaker）
   1. 生存模式：深夜开阔的野外，怪物分批次攻击玩家，玩家可以获得各种buff或符文。
   2. 关卡模式：玩家按照规划的路线依次清除怪物，并最终战胜boss。
+* 资源：
+  * Weapon System
+  * TaD - Sewer Kit
+  * Top-Down Dungeons
+  * Top-Down_Devil
+  * Underworld Cave Environment
 
 ### 游戏设计2
 
