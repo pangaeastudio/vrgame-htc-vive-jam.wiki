@@ -46,12 +46,19 @@
 
 ### 游戏设定
 
-* 类型： FPS射击（可支持三个视角切换：第一人称、过肩视角、第三人称）
-* 参考： 机甲世界
+* 类型：FPS射击（可支持三个视角切换：第一人称、过肩视角、第三人称）
+* 参考：机甲世界
 * 游戏画面：
-  * 战斗画面：
 ![](http://img.kongzhong.com/hawken/20130108/133.jpg)
+![](http://img.kongzhong.com/hawken/20130108/135.jpg)
+![](http://img.kongzhong.com/hawken/20130108/137.jpg)
+![](http://img.kongzhong.com/hawken/20130108/144.jpg)
+![](http://img.kongzhong.com/hawken/20130108/145.jpg)
+![](http://img.kongzhong.com/hawken/news/2012/09/19/2bea7edd131347986098.jpg)
+![](http://v.17173.com/v_1_11883/MTM5MzIxMw.html?t=77.378)
+
+* 风格：东方蒸汽朋克（古代中国）
+* 
 
 ### 游戏流程
-
 
