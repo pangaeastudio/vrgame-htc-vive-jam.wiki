@@ -6,3 +6,16 @@
 * Director：GameDirector自身预定义一些游戏状态UnityEvent，通过事件驱动游戏状态改变。
 * Stage：每个游戏Stage用Unity Scene实现和编辑
   * 包含机甲仓库、要塞、游戏关卡、生存副本、对战战场等。
+* 游戏对象尽量采用MVCS模式开发，Modle、View、Control、Service尽量分开
+  * 如机甲定义：
+    * View：形象、动画等
+    * Model：机甲属性、Player信息等
+    * Control：行走控制、武器控制、伤害控制等
+    
+
+### 基础技术选型
+
+* UI：新的UGUI
+* 事件：UnityEvent（封闭的或不需要可视化编辑的部分可用event delegate）
+* 动画：Mecanim
+* FSM/BT：NodeCanvas
