@@ -4,6 +4,7 @@ Welcome to the vrgame-htc-vive-jam wiki!
 * [[Design]]
   * [[Game Play]]
 * [[Development]]
+  * [[Technical Design]]
 * [[Resources & References]]
   * [[Scene]]
   * [[Actor]]
