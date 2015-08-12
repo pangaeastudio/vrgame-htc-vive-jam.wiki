@@ -2,6 +2,7 @@ Welcome to the vrgame-htc-vive-jam wiki!
 
 * [[Goal]]
 * [[Design]]
+  * [[Game Play]]
 * [[Development]]
 * [[Resources & References]]
   * [[Scene]]
